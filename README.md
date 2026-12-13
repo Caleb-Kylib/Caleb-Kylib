@@ -4,7 +4,10 @@
 
 I'm passionate about crafting beautiful, user-focused websites and applications. I blend my technical skills with creativity to build responsive, accessible, and fast digital experiences.
 
-🌱 Currently learning Typescript, Angular, Laravel, Python and Cloud(GCP and AWS)
+🧠 Currently learning and building with JavaScript, TypeScript, Angular, Laravel, Python and Cloud (GCP and AWS)
+👯 Looking to collaborate on exciting tech projects
+🤖 I participate also in Hackathons alot
+
 
 ---
 
