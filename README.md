@@ -2,7 +2,7 @@
 
 🎯 Fullstack Developer | 📚 Lifelong Learner
 
-I'm passionate about crafting beautiful, user-focused websites and applications. I blend my technical skills with creativity to build responsive, accessible, and fast digital experiences.
+Full-stack developer based in Nairobi building web applications end to end, from UI and backend to cloud deployment. I prioritize performance, accessibility and maintainable code. 
 
 🧠 Currently learning and building with JavaScript, TypeScript, Angular, Laravel, Python and Cloud (GCP and AWS)
 👯 Looking to collaborate on exciting tech projects
@@ -22,7 +22,11 @@ I'm passionate about crafting beautiful, user-focused websites and applications.
 ![Git](https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-Angular https://img.shields.io/badge/Angular-%23DD0031?style=for-the-badge&logo=angular&logoColor=white
+![Angular](https://img.shields.io/badge/Angular-%23DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-%23FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-%233776AB?style=for-the-badge&logo=python&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-%234285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
