@@ -5,6 +5,7 @@
 Full-stack developer based in Nairobi building web applications end to end, from UI and backend to cloud deployment. I prioritize performance, accessibility and maintainable code. 
 
 🧠 Currently learning and building with JavaScript, TypeScript, Angular, Laravel, Python and Cloud (GCP and AWS)
+
 👯 Looking to collaborate on exciting tech projects
 🤖 I participate also in Hackathons definetly 
 
