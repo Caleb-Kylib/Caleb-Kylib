@@ -1,4 +1,4 @@
-# 👋 Hey there, I'm Caleb Murero
+# 👋 Hey there, I'm Lemayian Murero
 
 🎯 Fullstack Developer | 📚 Lifelong Learner
 
@@ -6,7 +6,7 @@ I'm passionate about crafting beautiful, user-focused websites and applications.
 
 🧠 Currently learning and building with JavaScript, TypeScript, Angular, Laravel, Python and Cloud (GCP and AWS)
 👯 Looking to collaborate on exciting tech projects
-🤖 I participate also in Hackathons alot
+🤖 I participate also in Hackathons definetly 
 
 
 ---
@@ -22,6 +22,7 @@ I'm passionate about crafting beautiful, user-focused websites and applications.
 ![Git](https://img.shields.io/badge/Git-%23F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-%23121011?style=for-the-badge&logo=github&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-%23F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+Angular https://img.shields.io/badge/Angular-%23DD0031?style=for-the-badge&logo=angular&logoColor=white
 ![VS Code](https://img.shields.io/badge/VS%20Code-%23007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
